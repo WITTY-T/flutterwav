@@ -12914,4 +12914,37 @@ html{box-sizing:border-box}*,*::after,*::before{box-sizing:inherit}@keyframes sh
   background-color: red;
 }
 
+.accordion-body{
+  font-size: 25px;
+  padding: 20px;
+}
+.accordion-button,.collapsed{
+  font-size: 65px;
+  padding: 20px;
+}
+.accordion-item{
+  font-size: 65px;
+  padding: 20px;
+}
+.accordion{
+  padding: 50px;
+}
+.pop-upbanner {
+  background-color: #1e255e;
+  color: white;
+  width: 100%;
+  padding: 15px 60px 15px 20px;
+  position:fixed;
+  font-size: 20px;
+  line-height: 1.5;
+  display: flex;
+  z-index: 5  ;
+  top: 0;
+}
 
+
+
+/* Hide banner when checkbox is checked */
+#banner:checked + .pop-upbanner{
+  display: none;
+}

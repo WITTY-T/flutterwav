@@ -783,7 +783,7 @@ p .link {
   color: white;
   padding: 15px 60px 15px 20px;
   position:fixed;
-  font-size: p20x;
+  font-size: 20px;
   line-height: 1.5;
   display: flex;
   z-index: 5  ;
@@ -793,12 +793,8 @@ p .link {
 
 
 /* Hide banner when checkbox is checked */
-#bannerToggle:checked + .notification-banner {
-  display: none;
-}
-.fa-regular:hover + .pop-upbanner{
-    display: none;
-}
+
+
 #banner:checked + .pop-upbanner{
   display: none;
 }
@@ -2894,6 +2890,7 @@ p .link {
   text-align: left;
   width: 40vw;
   max-width: 56.2rem;
+  color: white;
   z-index: 2;
   transform: translateX(calc(var(--translate-x)));
   transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
